@@ -1,0 +1,46 @@
+1. Gerekli Kütüphaneleri Yükledik MİNİCONDA İLE ORTAM OLUŞTURDUK
+İlk olarak, yüz tanıma işlemi ve görüntü işleme için gerekli olan kütüphaneleri yükledik. Bu kütüphaneler:
+
+face_recognition: Bu kütüphane, yüz tanıma ve yüzlerin şifrelenmesi gibi işlemleri gerçekleştirebilmek için kullanılıyor. Yüzlerin fotoğraflarda nerede olduğunu tespit edebiliriz, aynı zamanda daha önce kaydedilmiş yüzlerle karşılaştırma yaparak tanıma işlemini gerçekleştirebiliriz.
+
+cv2 (OpenCV): Bu kütüphane görüntü işleme ve video kaydetme işlemleri için kullanılır. Burada, kameradan alınan görüntüleri işlerken, ekranda görüntü göstermek için OpenCV'yi kullandık.
+
+os: Dosya ve klasör işlemleri için kullanıyoruz. Öğrencilerin fotoğraflarının bulunduğu dizini belirtmek ve dosya yollarını birleştirmek için os kütüphanesinden faydalandık.
+
+2. Öğrenci Fotoğraflarını ve Bilgilerini Düzenledik
+Öğrencilerin fotoğraflarını düzenleyebilmek için her öğrencinin fotoğraf isimlerini bir sözlükte eşleştirdik. Örneğin, Ahmet Sakdemir'in 4 fotoğrafı varsa, bu fotoğrafları "ahmet_sakdemir" adı altında bir listeyle eşleştirdik. Böylece her öğrencinin fotoğraf dizisini tutmuş olduk.
+
+Ayrıca her öğrencinin adı, bölümü ve öğrenci numarası gibi bilgilerini içeren bir başka sözlük oluşturduk. Bu bilgiler daha sonra yüz tanıma işlemi yapılınca ekranda gösterilecek.
+
+3. Yüz Verilerini Topladık
+Bu adımda, öğrencilerin fotoğraflarını face_recognition kütüphanesini kullanarak yükledik ve her bir fotoğraftaki yüzleri tanıyıp, yüzlerin şifrelenmiş halleri olan "face encoding" verilerini aldık.
+
+Yüz Encoding (Yüz Şifreleme): Bu, bir yüzün matematiksel bir temsilidir. Yani her fotoğraf için, o yüzün özgün özelliklerinden bir şifreleme oluşturduk. Bu şifreleme sayesinde, daha sonra kamera görüntüsünde tanınan yüzlerin bu şifrelemeleriyle karşılaştırma yaparak kimliklerini tespit edeceğiz.
+
+Yüz verilerini known_face_encodings listesine, öğrenci adlarını ise known_face_names listesine ekledik. Bu iki liste, tanınan yüzleri karşılaştırmak için kullanılacak.
+
+4. Kamera ve Video Ayarları
+Bu adımda, bilgisayarımızın kameradan görüntü alabilmesi için OpenCV kullanarak kamerayı başlattık ve ayarları yaptık. Yüksek çözünürlükte video kaydı yapabilmesi için bazı parametreler ayarladık (örneğin, genişlik ve yükseklik ayarları).
+
+5. Yüz Tanıma ve Tanımlama İşlemi
+Kodun ana kısmı burada başlıyor. Kameradan alınan her kareyi işleyip, içindeki yüzleri tanıyıp karşılaştırma işlemi yapıyoruz:
+
+Yüz Konumlarını Bulma: face_locations fonksiyonu ile videodaki yüzlerin konumlarını tespit ediyoruz. Bu, her yüzün etrafındaki dikdörtgeni (sol, üst, sağ, alt) belirliyor.
+
+Yüz Şifrelerini Hesaplama: Elde ettiğimiz yüz konumlarına göre face_encodings fonksiyonu ile her yüzün şifrelemesini alıyoruz.
+
+Tanıma Yapma: Bu yüz şifrelerini daha önce yüklediğimiz ve şifrelediğimiz öğrenci yüzleriyle karşılaştırıyoruz. compare_faces fonksiyonu ile, kameradaki yüzlerden hangisinin daha önceki öğrenci yüzleriyle eşleştiğini buluyoruz. Eğer eşleşen bir yüz varsa, bu kişinin adını ekranda gösteriyoruz.
+
+6. Görsel ve Bilgiler Ekrana Yazdırma
+Tanınan yüzler için:
+
+Yüzü Çerçeveleme: Eğer kamera görüntüsünde bir yüz tespit edildiyse, bu yüzü cv2.rectangle fonksiyonu ile kırmızı bir dikdörtgenle çerçeveledik.
+
+Öğrenci Bilgilerini Gösterme: Ekranda öğrenci adı, bölüm ve öğrenci numarasını cv2.putText fonksiyonu ile yazdırıyoruz. Eğer yüz tanınmazsa, "Bilinmeyen" mesajını ve "Giriş yapılamadı" uyarısını gösteriyoruz.
+
+7. Kapanış
+Video kaydını sürekli olarak aldık ve kullanıcı q tuşuna basana kadar bu işlem devam etti. Kamera çalışmadığı durumda ise hata mesajı veriyoruz ve programdan çıkıyoruz.
+
+Sonuç olarak:
+Farklı Fotoğraflarda Yüz Algılama: Farklı fotoğraflardaki yüzlerin nasıl tanındığını şu şekilde açıklayabiliriz: Yüz şifreleme (face encoding) işlemi, bir yüzün özgün özelliklerine dayanır. Yani, farklı açılardan çekilen fotoğraflarda bile, yüzün kendine has matematiksel özelliği tanımlandığı için, face_recognition bu yüzü tanıyabiliyor. Örneğin, Ahmet Sakdemir'in farklı açıdan çekilmiş 4 fotoğrafından birini yüklesek bile, algoritma Ahmet'in yüzünü diğerlerinden ayırıp doğru şekilde tanıyacak.
+Bu kod, yüz tanıma ve tanımlama işlemlerini oldukça basit ve hızlı bir şekilde gerçekleştirebilecek şekilde yapılandırıldı.

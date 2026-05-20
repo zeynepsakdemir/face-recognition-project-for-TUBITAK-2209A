@@ -1,0 +1,3 @@
+C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build/CMakeFiles/neon_test.dir
+C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,876 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.22631 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+      Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:31.
+      
+      1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdC\\CompilerIdC.vcxproj" projesi (varsay─▒lan hedefler).
+      PrepareForBuild:
+        "Debug\\" dizini olu┼şturuluyor.
+        Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+        "Debug\\CompilerIdC.tlog\\" dizini olu┼şturuluyor.
+      InitializeBuildStatus:
+        "AlwaysCreate" belirtildi─şi i├ğin "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+        "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+        "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate" ├Â─şesine eri┼şiliyor.
+      "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdC\\CompilerIdC.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+      
+      Olu┼şturma ba┼şar─▒l─▒ oldu.
+          0 Uyar─▒
+          0 Hata
+      
+      Ge├ğen S├╝re 00:00:00.78
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/3.31.0-rc2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+      Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:32.
+      
+      1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" projesi (varsay─▒lan hedefler).
+      PrepareForBuild:
+        "Debug\\" dizini olu┼şturuluyor.
+        Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+        "Debug\\CompilerIdCXX.tlog\\" dizini olu┼şturuluyor.
+      InitializeBuildStatus:
+        "AlwaysCreate" belirtildi─şi i├ğin "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+        "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+        "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate" ├Â─şesine eri┼şiliyor.
+      "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\3.31.0-rc2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+      
+      Olu┼şturma ba┼şar─▒l─▒ oldu.
+          0 Uyar─▒
+          0 Hata
+      
+      Ge├ğen S├╝re 00:00:00.74
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/3.31.0-rc2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-syop3m"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-syop3m"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-syop3m'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e4918.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:33.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-syop3m\\cmTC_e4918.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_e4918.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-syop3m\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_e4918.dir\\Debug\\cmTC_e4918.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_e4918.dir\\Debug\\cmTC_e4918.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_e4918.dir\\Debug\\cmTC_e4918.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e4918.dir\\Debug\\\\" /Fd"cmTC_e4918.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e4918.dir\\Debug\\\\" /Fd"cmTC_e4918.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-syop3m\\Debug\\cmTC_e4918.exe" /INCREMENTAL /ILK:"cmTC_e4918.dir\\Debug\\cmTC_e4918.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-syop3m/Debug/cmTC_e4918.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-syop3m/Debug/cmTC_e4918.lib" /MACHINE:X64  /machine:x64 cmTC_e4918.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_e4918.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-syop3m\\Debug\\cmTC_e4918.exe
+        FinalizeBuildStatus:
+          "cmTC_e4918.dir\\Debug\\cmTC_e4918.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_e4918.dir\\Debug\\cmTC_e4918.tlog\\cmTC_e4918.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-syop3m\\cmTC_e4918.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.67
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34123.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-rei1ec"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-rei1ec"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-rei1ec'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7feca.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:34.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-rei1ec\\cmTC_7feca.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_7feca.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-rei1ec\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_7feca.dir\\Debug\\cmTC_7feca.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_7feca.dir\\Debug\\cmTC_7feca.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_7feca.dir\\Debug\\cmTC_7feca.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_7feca.dir\\Debug\\\\" /Fd"cmTC_7feca.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_7feca.dir\\Debug\\\\" /Fd"cmTC_7feca.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-rei1ec\\Debug\\cmTC_7feca.exe" /INCREMENTAL /ILK:"cmTC_7feca.dir\\Debug\\cmTC_7feca.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-rei1ec/Debug/cmTC_7feca.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-rei1ec/Debug/cmTC_7feca.lib" /MACHINE:X64  /machine:x64 cmTC_7feca.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_7feca.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-rei1ec\\Debug\\cmTC_7feca.exe
+        FinalizeBuildStatus:
+          "cmTC_7feca.dir\\Debug\\cmTC_7feca.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_7feca.dir\\Debug\\cmTC_7feca.tlog\\cmTC_7feca.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-rei1ec\\cmTC_7feca.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.74
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34123.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake:262 (check_include_file)"
+      - "dlib/cmake_utils/set_compiler_specific_options.cmake:52 (check_type_size)"
+      - "dlib/CMakeLists.txt:30 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-xiofzy"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-xiofzy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-xiofzy'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c4955.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:35.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\cmTC_c4955.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_c4955.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_c4955.dir\\Debug\\cmTC_c4955.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_c4955.dir\\Debug\\cmTC_c4955.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_c4955.dir\\Debug\\cmTC_c4955.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c4955.dir\\Debug\\\\" /Fd"cmTC_c4955.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\CheckIncludeFile.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c4955.dir\\Debug\\\\" /Fd"cmTC_c4955.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\Debug\\cmTC_c4955.exe" /INCREMENTAL /ILK:"cmTC_c4955.dir\\Debug\\cmTC_c4955.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-xiofzy/Debug/cmTC_c4955.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-xiofzy/Debug/cmTC_c4955.lib" /MACHINE:X64  /machine:x64 cmTC_c4955.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_c4955.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\Debug\\cmTC_c4955.exe
+        FinalizeBuildStatus:
+          "cmTC_c4955.dir\\Debug\\cmTC_c4955.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_c4955.dir\\Debug\\cmTC_c4955.tlog\\cmTC_c4955.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-xiofzy\\cmTC_c4955.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.73
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake:263 (check_include_file)"
+      - "dlib/cmake_utils/set_compiler_specific_options.cmake:52 (check_type_size)"
+      - "dlib/CMakeLists.txt:30 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-y9k01q"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-y9k01q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-y9k01q'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_9c5d0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:36.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\cmTC_9c5d0.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_9c5d0.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9c5d0.dir\\Debug\\\\" /Fd"cmTC_9c5d0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\CheckIncludeFile.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9c5d0.dir\\Debug\\\\" /Fd"cmTC_9c5d0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\Debug\\cmTC_9c5d0.exe" /INCREMENTAL /ILK:"cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-y9k01q/Debug/cmTC_9c5d0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-y9k01q/Debug/cmTC_9c5d0.lib" /MACHINE:X64  /machine:x64 cmTC_9c5d0.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_9c5d0.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\Debug\\cmTC_9c5d0.exe
+        FinalizeBuildStatus:
+          "cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_9c5d0.dir\\Debug\\cmTC_9c5d0.tlog\\cmTC_9c5d0.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-y9k01q\\cmTC_9c5d0.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.75
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake:264 (check_include_file)"
+      - "dlib/cmake_utils/set_compiler_specific_options.cmake:52 (check_type_size)"
+      - "dlib/CMakeLists.txt:30 (include)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-odx2q4"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-odx2q4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-odx2q4'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7417f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:37.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\cmTC_7417f.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_7417f.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_7417f.dir\\Debug\\cmTC_7417f.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_7417f.dir\\Debug\\cmTC_7417f.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_7417f.dir\\Debug\\cmTC_7417f.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7417f.dir\\Debug\\\\" /Fd"cmTC_7417f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\CheckIncludeFile.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7417f.dir\\Debug\\\\" /Fd"cmTC_7417f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\Debug\\cmTC_7417f.exe" /INCREMENTAL /ILK:"cmTC_7417f.dir\\Debug\\cmTC_7417f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-odx2q4/Debug/cmTC_7417f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-odx2q4/Debug/cmTC_7417f.lib" /MACHINE:X64  /machine:x64 cmTC_7417f.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_7417f.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\Debug\\cmTC_7417f.exe
+        FinalizeBuildStatus:
+          "cmTC_7417f.dir\\Debug\\cmTC_7417f.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_7417f.dir\\Debug\\cmTC_7417f.tlog\\cmTC_7417f.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-odx2q4\\cmTC_7417f.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.76
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake:156 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake:283 (__check_type_size_impl)"
+      - "dlib/cmake_utils/set_compiler_specific_options.cmake:52 (check_type_size)"
+      - "dlib/CMakeLists.txt:30 (include)"
+    checks:
+      - "Check size of void*"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-hgbb85"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-hgbb85"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HAVE_SIZE_OF_VOID_PTR"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-hgbb85'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_06bbc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:38.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\cmTC_06bbc.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_06bbc.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_06bbc.dir\\Debug\\cmTC_06bbc.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_06bbc.dir\\Debug\\cmTC_06bbc.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_06bbc.dir\\Debug\\cmTC_06bbc.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_06bbc.dir\\Debug\\\\" /Fd"cmTC_06bbc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\SIZE_OF_VOID_PTR.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_06bbc.dir\\Debug\\\\" /Fd"cmTC_06bbc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\SIZE_OF_VOID_PTR.c"
+          SIZE_OF_VOID_PTR.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\Debug\\cmTC_06bbc.exe" /INCREMENTAL /ILK:"cmTC_06bbc.dir\\Debug\\cmTC_06bbc.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-hgbb85/Debug/cmTC_06bbc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-hgbb85/Debug/cmTC_06bbc.lib" /MACHINE:X64  /machine:x64 cmTC_06bbc.dir\\Debug\\SIZE_OF_VOID_PTR.obj
+          cmTC_06bbc.vcxproj -> C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\Debug\\cmTC_06bbc.exe
+        FinalizeBuildStatus:
+          "cmTC_06bbc.dir\\Debug\\cmTC_06bbc.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_06bbc.dir\\Debug\\cmTC_06bbc.tlog\\cmTC_06bbc.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-hgbb85\\cmTC_06bbc.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.79
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "dlib/cmake_utils/check_if_neon_available.cmake:14 (try_compile)"
+      - "dlib/CMakeLists.txt:492 (include)"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/cmake_utils/test_for_neon"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build"
+    buildResult:
+      variable: "test_for_neon_worked"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" ALL_BUILD.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:39.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (varsay─▒lan hedefler).
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (1) 1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ZERO_CHECK.vcxproj" (2) olu┼şturuyor (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "x64\\Debug\\ZERO_CHECK\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        CustomBuild:
+          1>Checking Build System
+        FinalizeBuildStatus:
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\ZERO_CHECK.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ZERO_CHECK.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (1) 1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" (3) olu┼şturuyor (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "neon_test.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\Debug\\" dizini olu┼şturuluyor.
+          "neon_test.dir\\Debug\\neon_test.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "neon_test.dir\\Debug\\neon_test.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "neon_test.dir\\Debug\\neon_test.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        CustomBuild:
+          Building Custom Rule C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/cmake_utils/test_for_neon/CMakeLists.txt
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"neon_test.dir\\Debug\\\\" /Fd"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\Debug\\neon_test.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp"
+          neon_test.cpp
+        C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp(3,1): error C1189: #error:  "No NEON" [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" (varsay─▒lan hedef) (1) ->
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" (varsay─▒lan hedef) (3) ->
+        (ClCompile hedefi) -> 
+          C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp(3,1): error C1189: #error:  "No NEON" [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:15.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindBLAS.cmake:379 (check_function_exists)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindBLAS.cmake:423 (check_blas_libraries)"
+      - "dlib/cmake_utils/find_blas.cmake:433 (find_package)"
+      - "dlib/CMakeLists.txt:612 (include)"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-fgs821"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-fgs821"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "BLAS_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-fgs821'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_46377.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:54.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_46377.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_46377.dir\\Debug\\cmTC_46377.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_46377.dir\\Debug\\cmTC_46377.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_46377.dir\\Debug\\cmTC_46377.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=sgemm_ /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_46377.dir\\Debug\\\\" /Fd"cmTC_46377.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\CheckFunctionExists.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=sgemm_ /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_46377.dir\\Debug\\\\" /Fd"cmTC_46377.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\Debug\\cmTC_46377.exe" /INCREMENTAL /ILK:"cmTC_46377.dir\\Debug\\cmTC_46377.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-fgs821/Debug/cmTC_46377.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-fgs821/Debug/cmTC_46377.lib" /MACHINE:X64  /machine:x64 cmTC_46377.dir\\Debug\\CheckFunctionExists.obj
+        CheckFunctionExists.obj : error LNK2019: ├ğ├Âz├╝mlenmemi┼ş d─▒┼ş sembol sgemm_ i├ğin main i┼şlevinde ba┼şvuruldu [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj]
+        C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\Debug\\cmTC_46377.exe : fatal error LNK1120: 1 ├ğ├Âz├╝mlenmemi┼ş d─▒┼şlar [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj" (varsay─▒lan hedef) (1) ->
+        (Link hedefi) -> 
+          CheckFunctionExists.obj : error LNK2019: ├ğ├Âz├╝mlenmemi┼ş d─▒┼ş sembol sgemm_ i├ğin main i┼şlevinde ba┼şvuruldu [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj]
+          C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\Debug\\cmTC_46377.exe : fatal error LNK1120: 1 ├ğ├Âz├╝mlenmemi┼ş d─▒┼şlar [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-fgs821\\cmTC_46377.vcxproj]
+        
+            0 Uyar─▒
+            2 Hata
+        
+        Ge├ğen S├╝re 00:00:00.67
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindBLAS.cmake:475 (find_package)"
+      - "dlib/cmake_utils/find_blas.cmake:433 (find_package)"
+      - "dlib/CMakeLists.txt:612 (include)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-mqkgku"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-mqkgku"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-mqkgku'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_12a34.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:55.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\cmTC_12a34.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_12a34.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_12a34.dir\\Debug\\cmTC_12a34.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_12a34.dir\\Debug\\cmTC_12a34.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_12a34.dir\\Debug\\cmTC_12a34.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_12a34.dir\\Debug\\\\" /Fd"cmTC_12a34.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\src.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_12a34.dir\\Debug\\\\" /Fd"cmTC_12a34.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\src.c"
+          src.c
+        C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\src.c(1,10): error C1083: i├ğerme dosyas─▒ a├ğ─▒lam─▒yor: 'pthread.h': No such file or directory [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\cmTC_12a34.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\cmTC_12a34.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\cmTC_12a34.vcxproj" (varsay─▒lan hedef) (1) ->
+        (ClCompile hedefi) -> 
+          C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\src.c(1,10): error C1083: i├ğerme dosyas─▒ a├ğ─▒lam─▒yor: 'pthread.h': No such file or directory [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-mqkgku\\cmTC_12a34.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.40
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindBLAS.cmake:475 (find_package)"
+      - "dlib/cmake_utils/find_blas.cmake:433 (find_package)"
+      - "dlib/CMakeLists.txt:612 (include)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-66dvw1"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-66dvw1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-66dvw1'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bd56e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:56.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\cmTC_bd56e.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_bd56e.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_bd56e.dir\\Debug\\cmTC_bd56e.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_bd56e.dir\\Debug\\cmTC_bd56e.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_bd56e.dir\\Debug\\cmTC_bd56e.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bd56e.dir\\Debug\\\\" /Fd"cmTC_bd56e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\CheckFunctionExists.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bd56e.dir\\Debug\\\\" /Fd"cmTC_bd56e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\Debug\\cmTC_bd56e.exe" /INCREMENTAL /ILK:"cmTC_bd56e.dir\\Debug\\cmTC_bd56e.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-66dvw1/Debug/cmTC_bd56e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-66dvw1/Debug/cmTC_bd56e.lib" /MACHINE:X64  /machine:x64 cmTC_bd56e.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthreads.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\cmTC_bd56e.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\cmTC_bd56e.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\cmTC_bd56e.vcxproj" (varsay─▒lan hedef) (1) ->
+        (Link hedefi) -> 
+          LINK : fatal error LNK1104: 'pthreads.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-66dvw1\\cmTC_bd56e.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.54
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/FindBLAS.cmake:475 (find_package)"
+      - "dlib/cmake_utils/find_blas.cmake:433 (find_package)"
+      - "dlib/CMakeLists.txt:612 (include)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-v1yovw"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-v1yovw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-v1yovw'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_97324.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:47:56.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\cmTC_97324.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          "cmTC_97324.dir\\Debug\\" dizini olu┼şturuluyor.
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+          "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_97324.dir\\Debug\\cmTC_97324.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_97324.dir\\Debug\\cmTC_97324.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_97324.dir\\Debug\\cmTC_97324.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_97324.dir\\Debug\\\\" /Fd"cmTC_97324.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\CheckFunctionExists.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.41.34123
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_97324.dir\\Debug\\\\" /Fd"cmTC_97324.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\Debug\\cmTC_97324.exe" /INCREMENTAL /ILK:"cmTC_97324.dir\\Debug\\cmTC_97324.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-v1yovw/Debug/cmTC_97324.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/CMakeFiles/CMakeScratch/TryCompile-v1yovw/Debug/cmTC_97324.lib" /MACHINE:X64  /machine:x64 cmTC_97324.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthread.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\cmTC_97324.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\cmTC_97324.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\cmTC_97324.vcxproj" (varsay─▒lan hedef) (1) ->
+        (Link hedefi) -> 
+          LINK : fatal error LNK1104: 'pthread.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\CMakeFiles\\CMakeScratch\\TryCompile-v1yovw\\cmTC_97324.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.53
+        
+      exitCode: 1
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "dlib/cmake_utils/check_if_neon_available.cmake:14 (try_compile)"
+      - "dlib/CMakeLists.txt:492 (include)"
+    directories:
+      source: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/cmake_utils/test_for_neon"
+      binary: "C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build"
+    buildResult:
+      variable: "test_for_neon_worked"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Zeynep Akdemir/Desktop/face_recognition_project/dlib-master (1)/dlib-master/dlib/neon_test_build'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" ALL_BUILD.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 17.11.9+a69bbaaf5
+        Olu┼şturma ba┼şlat─▒ld─▒: 25.10.2024 17:49:02.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (varsay─▒lan hedefler).
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (1) 1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ZERO_CHECK.vcxproj" (2) olu┼şturuyor (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        CustomBuild:
+          T├╝m ├ğ─▒k─▒┼şlar g├╝ncel.
+        FinalizeBuildStatus:
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "x64\\Debug\\ZERO_CHECK\\ZERO_CHECK.tlog\\ZERO_CHECK.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ZERO_CHECK.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" projesi (1) 1 d├╝─ş├╝m├╝nde "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" (3) olu┼şturuyor (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Yap─▒land─▒r─▒lm─▒┼ş ├ğ─▒k─▒┼ş etkinle┼ştirildi. Derleyici tan─▒lamas─▒n─▒n bi├ğimlendirmesi hata hiyerar┼şisini yans─▒t─▒r. Daha fazla ayr─▒nt─▒ i├ğin bkz. https://aka.ms/cpp/structured-output.
+        InitializeBuildStatus:
+          "neon_test.dir\\Debug\\neon_test.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        CustomBuild:
+          T├╝m ├ğ─▒k─▒┼şlar g├╝ncel.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"neon_test.dir\\Debug\\\\" /Fd"C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\Debug\\neon_test.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp"
+          neon_test.cpp
+        C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp(3,1): error C1189: #error:  "No NEON" [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj]
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\ALL_BUILD.vcxproj" (varsay─▒lan hedef) (1) ->
+        "C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj" (varsay─▒lan hedef) (3) ->
+        (ClCompile hedefi) -> 
+          C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\cmake_utils\\test_for_neon\\neon_test.cpp(3,1): error C1189: #error:  "No NEON" [C:\\Users\\Zeynep Akdemir\\Desktop\\face_recognition_project\\dlib-master (1)\\dlib-master\\dlib\\neon_test_build\\neon_test.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.47
+        
+      exitCode: 1
+...
